@@ -23,5 +23,5 @@ Notes:
 
 - Ask for one lift and give its second. Then check the take: where the lift really lands, and slide the take so it
   meets the frame.
-- Name what you do not want. "No synth, no electronic beat" did more than another adjective.
+- Name what you do not want, not only what you want.
 - A steady pulse fights typing and ticks. Leave it out if the effects are rhythmic.
